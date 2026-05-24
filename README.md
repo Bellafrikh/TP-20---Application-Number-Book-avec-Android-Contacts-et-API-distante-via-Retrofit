@@ -1,4 +1,6 @@
-# NumberBook - Gestionnaire de Répertoire Intelligent
+# NumberBook - Gestionnaire de Répertoire 
+**Auteur :** Zaynab Bellafrikh (4IIR-G2)  
+**Institution :** EMSI - École Marocaine des Sciences de l'Ingénieur
 
 ## Description
 NumberBook est une application Android conçue pour faciliter la gestion et la sauvegarde de vos contacts. Elle permet de centraliser vos contacts locaux sur un serveur distant (Cloud) et d'effectuer des recherches globales au sein de votre base de données en ligne.
@@ -45,5 +47,7 @@ Le code source est organisé selon une architecture claire :
 3. Cliquez sur "Sauvegarder en ligne" pour synchroniser vos données avec le serveur.
 4. Saisissez un mot-clé dans le champ de recherche pour interroger la base de données distante.
 
-## Auteur
-Ce projet a été développé dans le cadre de l'apprentissage des interactions entre Android et les services Web.
+
+
+https://github.com/user-attachments/assets/eab950ec-5d40-4524-a867-2121355929bf
+
